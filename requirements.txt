@@ -1,0 +1,18 @@
+# Ray 分布式调度（Object Store 传递特征）
+ray[default]>=2.9.0
+
+# vLLM 高速多模态生成
+vllm>=0.6.0
+
+# Transformers & 视觉编码
+transformers>=4.40.0
+accelerate>=0.28.0
+Pillow>=10.0.0
+
+# QLoRA / LoRA 训练
+peft>=0.10.0
+bitsandbytes>=0.43.0
+torch>=2.2.0
+
+# 数据处理
+numpy>=1.24.0
